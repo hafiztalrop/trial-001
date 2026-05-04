@@ -1,0 +1,2 @@
+print("hafiz")
+print("world")
